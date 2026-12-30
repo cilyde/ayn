@@ -1,0 +1,68 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+.neon
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.jks
+*.keystore
+key.properties
+local.properties
+
+# Local app redirect URL (copy shell/lib/config.example.dart to shell/lib/config.dart)
+shell/lib/config.dart
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js / build outputs
+.next/
+out/
+.open-next/
+.pages-dist/
+.pages-engine.json
+.wrangler/
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# Model cache (downloaded at build/runtime)
+.model-cache/
+
+# Local verification & tooling output
+verification-proof.json
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+
+# Flutter / native artifacts (reinforces shell/.gitignore)
+shell/build/
+shell/.dart_tool/
+shell/.flutter-plugins-dependencies
+shell/ios/Pods/
+shell/macos/Pods/
+shell/ios/Flutter/ephemeral/
+shell/macos/Flutter/ephemeral/
+shell/**/xcuserdata/
+shell/android/.gradle/
+shell/android/.kotlin/
+shell/android/build/
+shell/android/local.properties
+shell/android/key.properties
+shell/android/*.jks
+shell/android/*.keystore

@@ -1,0 +1,112 @@
+{
+  "measuredAt": "2026-12-24T23:00:00Z",
+  "runs": [
+    {
+      "id": "newpro",
+      "title": "Unfamiliar reciters",
+      "description": "12 reciters from outside the sound model’s main training collection. Random ayahs, half of them started partway through.",
+      "clips": 118,
+      "metrics": {
+        "identified": 0.9153,
+        "ambiguous": 0.0593,
+        "wrong": 0.0339,
+        "latency": 2.56
+      }
+    },
+    {
+      "id": "pro",
+      "title": "Well-known reciters",
+      "description": "7 recitations, slow and melodic Mujawwad included. Random ayahs, many started partway through.",
+      "clips": 140,
+      "metrics": {
+        "identified": 0.9071,
+        "ambiguous": 0.0643,
+        "wrong": 0,
+        "latency": 3.84
+      }
+    },
+    {
+      "id": "learner",
+      "title": "Everyday learners",
+      "description": "Volunteers reciting on their own phones and computers, women and men. Mostly very short ayahs. Correct if the labelled ayah was shown at any point.",
+      "clips": 194,
+      "metrics": {
+        "identified": 0.6186,
+        "ambiguous": 0.1753,
+        "wrong": 0.0052,
+        "latency": 1.92
+      }
+    },
+    {
+      "id": "noise",
+      "title": "Background noise",
+      "description": "Fan-like noise and hum added at 5, 10 and 15 dB.",
+      "clips": 60,
+      "metrics": {
+        "identified": 0.9167,
+        "ambiguous": 0.0667,
+        "wrong": 0,
+        "latency": 4.16
+      }
+    },
+    {
+      "id": "reverb",
+      "title": "Mosque-like echo",
+      "description": "Long artificial reverberation added.",
+      "clips": 50,
+      "metrics": {
+        "identified": 0.96,
+        "ambiguous": 0.04,
+        "wrong": 0,
+        "latency": 4.48
+      }
+    },
+    {
+      "id": "audio-only",
+      "title": "Audio-only reference",
+      "description": "Unfamiliar reciters again, matched against one reciter’s audio with no text-derived sounds in the index.",
+      "clips": 118,
+      "metrics": {
+        "identified": 0.9237,
+        "ambiguous": 0.0593,
+        "wrong": 0.0254,
+        "latency": 2.56
+      }
+    },
+    {
+      "id": "movement",
+      "title": "Following edited recitation",
+      "description": "Passages edited to contain repeats, corrections, skips and returns to earlier ayahs. Word timings come from aligning a reference recording; the mark is sampled three times a second.",
+      "clips": 25,
+      "metrics": {
+        "word": 0.6296,
+        "wordNear": 0.9564,
+        "jumps": 1,
+        "jumpLatency": 0.6479,
+        "markLatency": 0.1898
+      }
+    },
+    {
+      "id": "returns",
+      "title": "Returning and repeating",
+      "description": "Sharper cases: a single word repeated at once, returns of one or two words, a whole ayah repeated, and a return across two ayahs.",
+      "clips": 20,
+      "metrics": {
+        "word": 0.613,
+        "wordNear": 0.9422,
+        "jumps": 0.9,
+        "jumpLatency": 0.5807,
+        "markLatency": 0.1522
+      }
+    },
+    {
+      "id": "speech",
+      "title": "Ordinary Arabic speech",
+      "description": "Read sentences from the FLEURS corpus.",
+      "clips": 120,
+      "metrics": {
+        "falseMatch": 0.0167
+      }
+    }
+  ]
+}
