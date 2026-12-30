@@ -200,4 +200,4 @@ Use **Check my microphone** on the start screen to measure peak input level for 
 
 ## Privacy
 
-Microphone audio is processed entirely on-device inside a Web Worker. No audio is recorded, persisted, or sent to any server.
+Microphone audio is processed entirely on-device inside a Web Worker. No audio is recorded, persisted, or sent to any server. See [PRIVACY.md](PRIVACY.md) for full details.
